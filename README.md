@@ -301,11 +301,4 @@ This project is intended for educational and portfolio purposes.
 
 ## 👤 Author
 
-**Sangavan Sivagnanam**
-
-Business Technology Management  
-Toronto Metropolitan University
-
-LinkedIn: *(Add your profile link)*
-
-GitHub: *(Add your GitHub profile link)*
+**Sangavan**
